@@ -1,0 +1,20 @@
+Name: Indonesian Beauty 
+
+Deskripsi: Indonesian Beauty adalah game fashion dan kecantikan 2D yang mengajak pemain menjadi stylist, makeup artist, desainer busana, serta pemilik salon dan butik. Keunikannya adalah keragaman karakter, koleksi fashion Nusantara, dan kontes kreatif ramah anak.
+
+Features
+---
+Desain dan Fitur bisa lihat di file @solution-design.md
+
+---
+Notes:
+- Dibangun dengan .NET 10 + Avalonia UI + Blitz.Net (https://github.com/DotNetVibeCoderz/Vibe_Graphics/tree/main/Blitz.Net) tersedia nuget-nya
+- Optimasi kode dengan best practice, best performance dan efisiensi memory
+- Dokumentasi yang lengkap, jelas, mudah dengan dua Bahasa (English dan Bahasa Indonesia)
+- Tambahkan screenshot-nya ke readme dan docs
+- Tambahkan info pada dokumentasi dan aplikasi: Dibuat oleh Ariana Mischa Fadhila dari Syubadubin Studios (side scrolling credit)  
+- PLAN.md untuk roadmap pengembangan, dan Progress.md untuk tracking development
+- UI UX-nya yang indah, lucu, menarik, dengan animasi, vfx yang smooth, hidup dan kaya 
+- Untuk generate game asset, Image dan 2D Art bisa dibantu Rodin MCP (gpt image flare)
+- Untuk generate sprite animasinya gunakan https://github.com/aldegad/sprite-gen (ini sudah pernah di install di local, cek lagi)
+- kembangkan lagi ide game-nya yang kreatif dan keren

@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>IndonesianBeauty.Core</RootNamespace>
+    <AssemblyName>IndonesianBeauty.Core</AssemblyName>
+  </PropertyGroup>
+</Project>

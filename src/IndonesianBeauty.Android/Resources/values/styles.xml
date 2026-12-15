@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="MyTheme" parent="Theme.AppCompat.Light.NoActionBar" />
+  <style name="MyTheme.NoActionBar" parent="@style/Theme.AppCompat.Light.NoActionBar">
+    <item name="android:windowActionBar">false</item>
+    <item name="android:windowBackground">@drawable/splash_bg</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:statusBarColor">#FFF8F4</item>
+    <item name="android:navigationBarColor">#2B1A2E</item>
+  </style>
+</resources>

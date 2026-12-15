@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/IndonesianBeauty.Core/IndonesianBeauty.Core.csproj" />
+    <Project Path="src/IndonesianBeauty.Engine/IndonesianBeauty.Engine.csproj" />
+    <Project Path="src/IndonesianBeauty.UI/IndonesianBeauty.UI.csproj" />
+    <Project Path="src/IndonesianBeauty.App/IndonesianBeauty.App.csproj" />
+    <Project Path="src/IndonesianBeauty.Android/IndonesianBeauty.Android.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/IndonesianBeauty.Tests/IndonesianBeauty.Tests.csproj" />
+  </Folder>
+</Solution>

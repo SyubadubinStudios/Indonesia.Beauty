@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>IndonesianBeauty.UI</RootNamespace>
+    <AssemblyName>IndonesianBeauty.UI</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.3.22" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.22" />
+    <PackageReference Include="Blitz.Net" Version="1.0.0" />
+    <PackageReference Include="Blitz.Net.Avalonia" Version="1.0.0" />
+    <PackageReference Include="Blitz.Net.Audio" Version="1.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IndonesianBeauty.Core\IndonesianBeauty.Core.csproj" />
+    <ProjectReference Include="..\IndonesianBeauty.Engine\IndonesianBeauty.Engine.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\**" />
+  </ItemGroup>
+</Project>
